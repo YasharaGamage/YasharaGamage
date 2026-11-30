@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title">
+  <title id="title">hello, world. I'm Yashara Gamage. Building scalable systems.</title>
+  <rect x="1" y="1" width="1198" height="318" fill="#090D10" stroke="#30363D" stroke-width="2"/>
+  <g font-family="'JetBrains Mono', Consolas, 'Liberation Mono', Menlo, monospace">
+    <text x="66" y="120" fill="#7EE787" font-size="88" font-weight="700" textLength="686" lengthAdjust="spacing">hello, world.</text>
+    <rect x="765" y="61" width="26" height="59" fill="#7EE787"/>
+    <text x="66" y="202" fill="#E6EDF3" font-size="62">I'm Yashara Gamage.</text>
+    <text x="66" y="271" fill="#8B949E" font-size="56">Building scalable systems.</text>
+  </g>
+</svg>
