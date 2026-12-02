@@ -1,4 +1,4 @@
-![hello, world. I'm Yashara Gamage. Building scalable systems.](assets/banner.svg)
+![hello, world.](assets/banner.svg)
 
 <p align="center">Full Stack · DevOps · IoT · Machine Learning</p>
 
