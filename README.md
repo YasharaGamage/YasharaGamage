@@ -48,11 +48,15 @@ Passionate about full stack development, DevOps, IoT and machine learning. I enj
 
 ### [SkillNet](https://github.com/YasharaGamage/SkillNet)
 
+<a href="https://github.com/YasharaGamage/SkillNet"><img src="SkillNet.png" alt="SkillNet recruitment platform homepage" width="600"></a>
+
 AI-powered recruitment and job matching platform built by Group 26 for NSBM Green University's Software Architecture module.
 
 **Stack** · C#, ASP.NET Core, React
 
 ### [FindMyMeds](https://github.com/YasharaGamage/FindMyMeds)
+
+<a href="https://github.com/YasharaGamage/FindMyMeds"><img src="Findmymeds.png" alt="FindMyMeds healthcare platform homepage" width="600"></a>
 
 Collaborative healthcare web app for finding and reserving medicines at local pharmacies. Forked from [Methu25/FindMyMeds](https://github.com/Methu25/FindMyMeds).
 
